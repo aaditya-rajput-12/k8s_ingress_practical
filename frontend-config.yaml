@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: ingress-demo
+
+data:
+  index.html: |
+    <html>
+      <h1>Frontend for practicing ingress.</h1>
+    </html>
